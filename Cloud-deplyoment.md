@@ -17,7 +17,7 @@
 4. Change directory  
 `cd functions`
 
-5. Initialise** new Firebase project**   
+5. Initialise **new Firebase project**   
 `firebase init`
 
 6. Set **Firebase environment variables**  
