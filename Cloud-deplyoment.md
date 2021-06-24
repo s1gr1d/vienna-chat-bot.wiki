@@ -5,7 +5,7 @@
 
 ### Setup
 
-1. Install **Firebase CLI**
+1. Install **Firebase CLI**  
 `npm install -g firebase-tools`
 
 2. **Sign into** Firebase 
